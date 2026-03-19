@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LocalPixel | Punjabian Da Dhaba Demo Showcase</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-low": "#1c1b1b",
+                        "on-secondary": "#2f3131",
+                        "on-primary": "#402d00",
+                        "surface-variant": "#353534",
+                        "inverse-surface": "#e5e2e1",
+                        "on-secondary-fixed-variant": "#454747",
+                        "inverse-on-surface": "#313030",
+                        "surface-container": "#201f1f",
+                        "on-tertiary-fixed-variant": "#00468b",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-error": "#690005",
+                        "primary-fixed-dim": "#f6be39",
+                        "error": "#ffb4ab",
+                        "on-surface-variant": "#d3c5ae",
+                        "primary-container": "#d4a017",
+                        "on-secondary-container": "#b4b5b5",
+                        "surface": "#131313",
+                        "surface-container-high": "#2a2a2a",
+                        "outline": "#9b8f7a",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-surface": "#e5e2e1",
+                        "tertiary-container": "#72a9ff",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-primary-fixed": "#261a00",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-tertiary-fixed": "#001b3d",
+                        "primary": "#f6be39",
+                        "surface-dim": "#131313",
+                        "surface-container-highest": "#353534",
+                        "surface-tint": "#f6be39",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#5c4300",
+                        "background": "#131313",
+                        "on-tertiary": "#003062",
+                        "surface-bright": "#3a3939",
+                        "secondary": "#c6c6c7",
+                        "tertiary": "#a9c7ff",
+                        "on-tertiary-container": "#003d7a",
+                        "primary-fixed": "#ffdfa0",
+                        "inverse-primary": "#795900",
+                        "outline-variant": "#4f4634",
+                        "on-primary-container": "#503a00",
+                        "tertiary-fixed-dim": "#a9c7ff",
+                        "on-background": "#e5e2e1",
+                        "secondary-container": "#454747",
+                        "tertiary-fixed": "#d6e3ff"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar for editorial feel */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0e0e0e; }
+        ::-webkit-scrollbar-thumb { background: #4f4634; }
+    </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface antialiased">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/80 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-8 py-6 max-w-[1920px] mx-auto">
+<div class="text-xl font-bold tracking-tighter text-[#F6BE39]">LocalPixel</div>
+<nav class="hidden md:flex gap-8">
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[12px] font-medium text-[#F6BE39] border-l-2 border-[#F6BE39] ml-[-2px] pl-2">Demo Showcase</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[12px] font-medium text-[#C6C6C7] hover:text-[#F6BE39] transition-colors duration-300">Portfolio</span>
+<span class="font-['Inter'] uppercase tracking-[0.1em] text-[12px] font-medium text-[#C6C6C7] hover:text-[#F6BE39] transition-colors duration-300">Contact</span>
+</nav>
+</div>
+</header>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="text-center mb-20">
+<p class="font-['Inter'] uppercase tracking-[0.2em] text-[11px] font-semibold text-primary mb-4">Prepared exclusively for</p>
+<h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter mb-4 text-on-background">Punjabian Da Dhaba</h1>
+<p class="font-['Inter'] text-sm tracking-widest text-on-surface-variant uppercase mb-8">Rampur Garden, Bareilly</p>
+<div class="max-w-2xl mx-auto mb-12">
+<p class="text-lg md:text-xl text-secondary font-light leading-relaxed">
+                    3 unique website designs taiyaar hain — apni pasand ka design chuniye
+                </p>
+</div>
+<div class="w-24 h-px bg-outline-variant/30 mx-auto"></div>
+</section>
+<!-- Demo Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+<!-- Card 1: Royal Punjabi -->
+<div class="group bg-surface border-t-4 border-[#D4A017] flex flex-col h-full hover:-translate-y-2 transition-transform duration-500">
+<div class="p-4 flex justify-between items-center bg-surface-container-low">
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#D4A017]">Royal Dark</span>
+<span class="material-symbols-outlined text-sm text-outline">more_horiz</span>
+</div>
+<!-- Mock Browser -->
+<div class="h-[240px] w-full relative overflow-hidden bg-[#1A1208]">
+<div class="absolute inset-0 opacity-20 pointer-events-none" data-alt="Subtle golden radial dot pattern" style="background-image: radial-gradient(#D4A017 1px, transparent 1px); background-size: 20px 20px;"></div>
+<div class="absolute inset-0 flex items-center justify-center p-8">
+<div class="text-center">
+<div class="w-12 h-12 bg-[#D4A017] mx-auto mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary">restaurant</span>
+</div>
+<div class="h-2 w-24 bg-[#D4A017]/40 mx-auto mb-2"></div>
+<div class="h-1 w-16 bg-[#D4A017]/20 mx-auto"></div>
+</div>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="text-2xl font-bold mb-3 text-on-background">Royal Punjabi</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Dark, bold aur premium — evening dining feel</p>
+<button class="w-full py-4 border border-[#D4A017] text-[#D4A017] font-bold uppercase tracking-widest text-xs hover:bg-[#D4A017] hover:text-on-primary transition-all duration-300">
+                        Preview Dekho →
+                    </button>
+</div>
+</div>
+<!-- Card 2: Street Fresh -->
+<div class="group bg-surface border-t-4 border-[#E63312] flex flex-col h-full hover:-translate-y-2 transition-transform duration-500">
+<div class="p-4 flex justify-between items-center bg-surface-container-low">
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#E63312]">Street Bold</span>
+<span class="material-symbols-outlined text-sm text-outline">more_horiz</span>
+</div>
+<!-- Mock Browser -->
+<div class="h-[240px] w-full relative overflow-hidden bg-white">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-[#E63312]/5 translate-x-1/4 skew-x-12"></div>
+<div class="absolute inset-0 flex items-center justify-center p-8">
+<div class="text-left w-full">
+<div class="h-8 w-32 bg-[#E63312] mb-4"></div>
+<div class="h-2 w-48 bg-gray-200 mb-2"></div>
+<div class="h-2 w-40 bg-gray-200"></div>
+</div>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="text-2xl font-bold mb-3 text-on-background">Street Fresh</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Bright, modern aur energetic — young crowd</p>
+<button class="w-full py-4 border border-[#E63312] text-[#E63312] font-bold uppercase tracking-widest text-xs hover:bg-[#E63312] hover:text-white transition-all duration-300">
+                        Preview Dekho →
+                    </button>
+</div>
+</div>
+<!-- Card 3: Warm Minimal -->
+<div class="group bg-surface border-t-4 border-[#C4622D] flex flex-col h-full hover:-translate-y-2 transition-transform duration-500">
+<div class="p-4 flex justify-between items-center bg-surface-container-low">
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#C4622D]">Warm Minimal</span>
+<span class="material-symbols-outlined text-sm text-outline">more_horiz</span>
+</div>
+<!-- Mock Browser -->
+<div class="h-[240px] w-full relative overflow-hidden bg-[#FAF7F2]">
+<div class="absolute bottom-0 left-0 w-full h-1/3 bg-[#C4622D]/10"></div>
+<div class="absolute inset-0 flex flex-col items-center justify-center p-8">
+<div class="w-16 h-px bg-[#C4622D] mb-6"></div>
+<div class="h-3 w-40 bg-[#C4622D]/20 mb-3"></div>
+<div class="h-2 w-24 bg-[#C4622D]/10"></div>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="text-2xl font-bold mb-3 text-on-background">Warm Minimal</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Clean, elegant aur trustworthy — family friendly</p>
+<button class="w-full py-4 border border-[#C4622D] text-[#C4622D] font-bold uppercase tracking-widest text-xs hover:bg-[#C4622D] hover:text-white transition-all duration-300">
+                        Preview Dekho →
+                    </button>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-3xl mx-auto text-center py-16 px-8 bg-surface-container rounded-lg border border-outline-variant/10">
+<h2 class="text-3xl font-bold mb-6 text-on-background">Pasand aa gaya? Humse baat karein</h2>
+<a class="inline-flex items-center gap-3 bg-[#25D366] hover:bg-[#128C7E] text-white px-10 py-5 rounded-full font-bold transition-all duration-300 group mb-8 shadow-xl shadow-[#25D366]/10" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+                WhatsApp Karo
+            </a>
+<p class="text-on-surface-variant text-sm leading-relaxed max-w-lg mx-auto italic">
+                "Chosen design mein aapka actual menu, photos aur details add karke final website ready karenge — 48 ghante mein."
+            </p>
+</section>
+</main>
+<!-- Footer Anchor -->
+<footer class="bg-[#0E0E0E] w-full border-t border-[#4F4634]/20">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-12 py-16 gap-8">
+<div class="font-bold text-[#F6BE39]">LocalPixel</div>
+<div class="font-['Inter'] text-sm tracking-wide text-[#C6C6C7]">Made by LocalPixel | Bareilly</div>
+<div class="flex gap-6">
+<a class="text-[#C6C6C7] hover:text-[#D4A017] transition-all duration-200 text-sm" href="#">Instagram</a>
+<a class="text-[#C6C6C7] hover:text-[#D4A017] transition-all duration-200 text-sm" href="#">Dribbble</a>
+<a class="text-[#C6C6C7] hover:text-[#D4A017] transition-all duration-200 text-sm" href="#">LinkedIn</a>
+</div>
+</div>
+</footer>
+</body></html>
